@@ -1,0 +1,13 @@
+[package]
+name = "vibe-cli"
+version = "0.1.0"
+edition = "2024"
+description = "Lightweight interactive AI vibe-coding CLI assistant written in pure Rust std"
+authors = ["Vibe Coder"]
+
+[[bin]]
+name = "vibe"
+path = "src/main.rs"
+
+[dependencies]
+# Zero external dependencies: ultra-fast compile time using only Rust std + system curl
